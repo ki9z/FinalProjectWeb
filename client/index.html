@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Final Photo App</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="toolbar-left">
+        <h1>Kenz Photo Sharing</h1>
+      </div>
+      <div class="toolbar-center" id="toolbarMessage">Please login to continue</div>
+      <div class="toolbar-right">
+        <button id="postsBtn" class="btn btn-outline hidden">Posts</button>
+        <button id="addPostBtn" class="btn btn-primary hidden">Add New Post</button>
+        <button id="addPhotoBtn" class="btn btn-secondary hidden">Add Photo</button>
+        <button id="logoutBtn" class="btn btn-danger hidden">Logout</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="panel" id="usersPanel">
+        <h2>Users</h2>
+        <div id="usersList" class="users-list"></div>
+      </aside>
+
+      <section class="panel" id="mainPanel">
+        <div id="appView"></div>
+      </section>
+    </main>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
